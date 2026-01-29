@@ -1,0 +1,53 @@
+
+
+POST http://127.0.0.1:8000/api/users/create_user/
+Content-Type: application/json
+
+{
+    
+  "name": "Fatema Begum",
+  "email": "b1@gmail.com",
+  "phone_number": "01811223344",
+  "division": "Chattogram",
+  "district": "Chattogram",
+  "upazila": "Kotwali",
+  "gender": "F",
+  "id_type": "agent",
+  "created_by": "self",
+  "password": "b1"
+
+}
+
+###
+POST http://127.0.0.1:8000/api/login/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY5NzAwMjc4LCJpYXQiOjE3Njk2OTY2NzgsImp0aSI6IjZmZTA1MDkxYzI3ZTQzZTQ4ZWM3MmYzODcyYzVhNWQzIiwidXNlcl9pZCI6IjIwIn0.uFdKII-O-BL67JUEcFjVIspvFCOaNWXZ-CLVKFofGL8
+
+{
+  "email": "b1@gmail.com",
+  "password": "b1"
+}
+
+
+
+###
+POST http://127.0.0.1:8000/api/logout/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY5NzAwNDc4LCJpYXQiOjE3Njk2OTY4NzgsImp0aSI6IjI3M2RmNmVmYzMzZDRiOTNhOTRiZmFkMjUzMTQxZDI3IiwidXNlcl9pZCI6IjIwIn0.-02q7m7eKk1uDxeLT8Z0A9C5nq15SIZCes0DgfXyz8Y
+
+
+{
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc3MDMwMTY0MywiaWF0IjoxNzY5Njk2ODQzLCJqdGkiOiJiOTA3OWQwMTg1ZGM0N2U0YWU5MzY4NTdhZTU5NWRjYSIsInVzZXJfaWQiOiIyMCJ9.ghaLby-qexZ4cCWSh1MNtQQQTWdXG7HhLJDjiTTGk6c"
+
+}
+
+
+
+###
+POST http://localhost:8000/api/token/refresh/
+Content-Type: application/json
+
+{
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc3MDMwMTY0MywiaWF0IjoxNzY5Njk2ODQzLCJqdGkiOiJiOTA3OWQwMTg1ZGM0N2U0YWU5MzY4NTdhZTU5NWRjYSIsInVzZXJfaWQiOiIyMCJ9.ghaLby-qexZ4cCWSh1MNtQQQTWdXG7HhLJDjiTTGk6c"
+
+}

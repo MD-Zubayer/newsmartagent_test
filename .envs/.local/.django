@@ -1,0 +1,19 @@
+# General
+# ------------------------------------------------------------------------------
+# Django
+DJANGO_SECRET_KEY=4v@=xk&w2c=99lw+t^)srz)@=2ekt!ve3^8fx)l)@*&2ixj%k^
+DJANGO_DEBUG=True
+DJANGO_ALLOWED_HOSTS=*
+
+USE_DOCKER=yes
+IPYTHONDIR=/app/.ipython
+# Redis
+# ------------------------------------------------------------------------------
+REDIS_URL=redis://redis:6379/0
+
+# Celery
+# ------------------------------------------------------------------------------
+
+# Flower
+CELERY_FLOWER_USER=nwtDZVHmqelrAYQAqftmrvTWDsIecUmw
+CELERY_FLOWER_PASSWORD=KeavxfvHMHR7CFOcLrHFAMkrcxwx3BJJKA2RKWPJ4ani47zFmPtiWGdWQiWK3QYi

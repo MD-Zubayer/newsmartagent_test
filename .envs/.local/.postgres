@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=new_smart_agent_test_2
+POSTGRES_USER=kaxqFgWuexiyJJgAWBapxeoLJSQTsnsS
+POSTGRES_PASSWORD=se84T8xNUUwLdDQkrTP2hCfztmzc3kqPlnInGIYaQrITbbSdL3dWKG37p3x9FH2A

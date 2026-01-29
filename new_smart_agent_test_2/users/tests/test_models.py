@@ -1,0 +1,5 @@
+from new_smart_agent_test_2.users.models import User
+
+
+def test_user_get_absolute_url(user: User):
+    assert user.get_absolute_url() == f"/users/{user.pk}/"
